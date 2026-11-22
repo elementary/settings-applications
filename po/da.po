@@ -4,8 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-05 18:04+0000\n"
 "PO-Revision-Date: 2026-11-22 21:04+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"Last-Translator: CodeBeats <nicholai67@hotmail.com>\n"
 "Language-Team: Danish <https://l10n.elementaryos.org/projects/settings/"
 "applications/da/>\n"
 "Language: da\n"
@@ -17,10 +16,8 @@ msgstr ""
 "X-Launchpad-Export-Date: 2016-11-26 05:52+0000\n"
 
 #: src/Plug.vala:44
-#, fuzzy
-#| msgid "Manage default and startup applications"
 msgid "Manage default apps, startup apps, and app permissions"
-msgstr "Administrer standard- og opstartsapplikationer"
+msgstr "Administrer standard apps, opstarts apps og app tilladelser"
 
 #: src/Plug.vala:45
 msgid "Applications"
@@ -36,7 +33,7 @@ msgstr "Standard Apps"
 
 #: src/Plug.vala:106
 msgid "Permissions"
-msgstr ""
+msgstr "Tilladelser"
 
 #: src/Plug.vala:107
 msgid "Sandboxing"
@@ -106,10 +103,8 @@ msgid "Home Folder"
 msgstr "Hjemmemappe"
 
 #: src/Permissions/Backend/App.vala:43
-#, fuzzy
-#| msgid "Home Folder"
 msgid "System Folders"
-msgstr "Hjemmemappe"
+msgstr "Systemmapper"
 
 #: src/Permissions/Backend/App.vala:44
 msgid "Devices"
@@ -125,7 +120,7 @@ msgstr "Bluetooth"
 
 #: src/Permissions/Backend/App.vala:47
 msgid "Printing"
-msgstr ""
+msgstr "Udskrivning"
 
 #: src/Permissions/Backend/App.vala:48
 msgid "Secure Shell Agent"
@@ -141,7 +136,7 @@ msgstr ""
 
 #: src/Permissions/Widgets/AppSettingsView.vala:64
 msgid "Advanced System Access"
-msgstr ""
+msgstr "Avanceret Systemadgang"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:67
 msgid ""
@@ -150,10 +145,8 @@ msgid ""
 msgstr ""
 
 #: src/Permissions/Widgets/AppSettingsView.vala:70
-#, fuzzy
-#| msgid "Default"
 msgid "Reset to Defaults"
-msgstr "Standard"
+msgstr "Nulstil til standardindstillinger"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:121
 msgid ""
@@ -180,7 +173,7 @@ msgstr ""
 
 #: src/Permissions/Widgets/AppSettingsView.vala:141
 msgid "Manage printers and see the print queue."
-msgstr ""
+msgstr "Administrer printere og se udskriftskøen."
 
 #: src/Permissions/Widgets/AppSettingsView.vala:145
 msgid "Connect to other devices on the network via SSH."
