@@ -3,284 +3,286 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-05 18:04+0000\n"
-"PO-Revision-Date: 2023-06-28 13:07+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-applications/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"applications/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2016-11-26 05:52+0000\n"
 
 #: src/Plug.vala:44
 msgid "Manage default apps, startup apps, and app permissions"
 msgstr ""
+"Կառավարել լռելյայն և ինքնագործարկվող հավելվածները, ինչպես նաև հավելվածների "
+"թույլտվությունները"
 
 #: src/Plug.vala:45
 msgid "Applications"
-msgstr "Ծրագրեր"
+msgstr "Հավելվածներ"
 
 #: src/Plug.vala:104 src/Sidebar.vala:25 src/Startup/Startup.vala:16
 msgid "Startup"
-msgstr "Մեկնարկ"
+msgstr "Ինքնագործարկում"
 
 #: src/Plug.vala:105
 msgid "Default Apps"
-msgstr ""
+msgstr "Լռելյայն հավելվածներ"
 
 #: src/Plug.vala:106
 msgid "Permissions"
-msgstr ""
+msgstr "Թույլտվություններ"
 
 #: src/Plug.vala:107
 msgid "Sandboxing"
-msgstr ""
+msgstr "Մեկուսացված միջավայր"
 
 #: src/Plug.vala:108
 msgid "Confinement"
-msgstr ""
+msgstr "Մեկուսացում"
 
 #: src/Plug.vala:109 src/Plug.vala:110 src/Plug.vala:111 src/Plug.vala:112
 #: src/Plug.vala:113 src/Plug.vala:114 src/Plug.vala:115 src/Plug.vala:116
 msgid "Default"
-msgstr "Նախնական"
+msgstr "Լռելյայն"
 
 #: src/Plug.vala:109 src/Defaults/DefaultPlug.vala:19
-#, fuzzy
 msgid "Web Browser"
-msgstr "Վեբ բրոուզեր"
+msgstr "Վեբ զննարկիչ"
 
 #: src/Plug.vala:110 src/Defaults/DefaultPlug.vala:24
-#, fuzzy
 msgid "Email Client"
-msgstr "Էլ. փոստի կլիենտ՝"
+msgstr "Էլ. փոստի հավելված"
 
 #: src/Plug.vala:111 src/Defaults/DefaultPlug.vala:29
-#, fuzzy
 msgid "Calendar"
 msgstr "Օրացույց"
 
 #: src/Plug.vala:112 src/Defaults/DefaultPlug.vala:34
-#, fuzzy
 msgid "Video Player"
-msgstr "Վիդեո նվագարկիչ՝"
+msgstr "Տեսանյութերի նվագարկիչ"
 
 #: src/Plug.vala:113 src/Defaults/DefaultPlug.vala:39
-#, fuzzy
 msgid "Music Player"
-msgstr "Նվագարկիչ"
+msgstr "Երաժշտական նվագարկիչ"
 
 #: src/Plug.vala:114 src/Defaults/DefaultPlug.vala:49
-#, fuzzy
 msgid "Text Editor"
-msgstr "Տեքստային խմբագրիչ"
+msgstr "Տեքստային խմբագիր"
 
 #: src/Plug.vala:115 src/Defaults/DefaultPlug.vala:44
-#, fuzzy
 msgid "Image Viewer"
-msgstr "Պատկերներ ցուցադրող"
+msgstr "Պատկերների դիտարկիչ"
 
 #: src/Plug.vala:116 src/Defaults/DefaultPlug.vala:54
-#, fuzzy
 msgid "File Browser"
-msgstr "Ֆայլային բրուզեր"
+msgstr "Ֆայլերի կառավարիչ"
 
 #: src/Sidebar.vala:21 src/Defaults/DefaultPlug.vala:12
-#, fuzzy
-#| msgid "Default"
 msgid "Defaults"
-msgstr "Նախնական"
+msgstr "Լռելյայն"
 
 #: src/Sidebar.vala:29 src/Sidebar.vala:45
-#, fuzzy
-#| msgid "Search Applications"
 msgid "Search Apps"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Որոնել հավելվածներ"
 
 #: src/Sidebar.vala:141
 msgid "System"
-msgstr ""
+msgstr "Համակարգ"
 
 #: src/Sidebar.vala:146
 msgid "Apps"
-msgstr ""
+msgstr "Հավելվածներ"
 
 #: src/Permissions/Backend/App.vala:42
 msgid "Home Folder"
-msgstr ""
+msgstr "Անձնական պանակ"
 
 #: src/Permissions/Backend/App.vala:43
 msgid "System Folders"
-msgstr ""
+msgstr "Համակարգային պանակներ"
 
 #: src/Permissions/Backend/App.vala:44
 msgid "Devices"
-msgstr ""
+msgstr "Սարքեր"
 
 #: src/Permissions/Backend/App.vala:45
 msgid "Network"
-msgstr ""
+msgstr "Ցանց"
 
 #: src/Permissions/Backend/App.vala:46
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 #: src/Permissions/Backend/App.vala:47
 msgid "Printing"
-msgstr ""
+msgstr "Տպագրություն"
 
 #: src/Permissions/Backend/App.vala:48
 msgid "Secure Shell Agent"
-msgstr ""
+msgstr "Secure Shell գործակալ"
 
 #: src/Permissions/Backend/App.vala:49
 msgid "GPU Acceleration"
-msgstr ""
+msgstr "GPU արագացում"
 
 #: src/Permissions/Backend/PermissionStore.vala:66
 msgid "Couldn't set permission"
-msgstr ""
+msgstr "Չհաջողվեց սահմանել թույլտվությունը"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:64
 msgid "Advanced System Access"
-msgstr ""
+msgstr "Ընդլայնված հասանելիություն համակարգին"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:67
 msgid ""
 "Access to system features can be restricted to make apps more secure, but "
 "some apps may not function properly without it"
 msgstr ""
+"Հավելվածներն ավելի անվտանգ դարձնելու համար համակարգի հնարավորությունների "
+"հասանելիությունը կարող է սահմանափակվել, սակայն որոշ հավելվածներ առանց դրա "
+"կարող են ճիշտ չաշխատել"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:70
-#, fuzzy
-#| msgid "Default"
 msgid "Reset to Defaults"
-msgstr "Նախնական"
+msgstr "Վերականգնել լռելյայն կարգավորումները"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:121
 msgid ""
 "Including all documents, downloads, music, pictures, videos, and any hidden "
 "folders."
 msgstr ""
+"Ներառյալ բոլոր փաստաթղթերը, ներբեռնումները, երաժշտությունը, նկարները, "
+"տեսանյութերն և բոլոր թաքնված պանակները։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:125
 msgid "Including everyone's Home folders, but not including system internals."
 msgstr ""
+"Ներառյալ բոլորի անձնական պանակները, բայց առանց համակարգի ներքին ֆայլերի։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:129
 msgid ""
 "Manage all connected devices, such as webcams, microphones, and USB devices."
 msgstr ""
+"Կառավարել բոլոր միացված սարքերը, օրինակ՝ վեբ տեսախցիկները, խոսափողերն և USB "
+"սարքերը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:133
 msgid "Connect to the Internet and local networks."
-msgstr ""
+msgstr "Միանալ համացանցին և տեղային ցանցերին։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:137
 msgid "Manage Bluetooth devices including pairing, unpairing, and discovery."
 msgstr ""
+"Կառավարել Bluetooth սարքերը, այդ թվում՝ զուգակցումը, ապազուգակցումն և "
+"հայտնաբերումը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:141
 msgid "Manage printers and see the print queue."
-msgstr ""
+msgstr "Կառավարել տպիչներն և դիտել տպման հերթը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:145
 msgid "Connect to other devices on the network via SSH."
-msgstr ""
+msgstr "Միանալ ցանցի այլ սարքերին SSH-ով։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:149
 msgid "Accelerate graphical output."
-msgstr ""
+msgstr "Արագացնել գրաֆիկական պատկերումը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:175
 msgid "Background Activity"
-msgstr ""
+msgstr "Ֆոնային գործունեություն"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:176
 msgid "Perform tasks and use system resources while its window is closed."
 msgstr ""
+"Կատարել առաջադրանքներ և օգտագործել համակարգի ռեսուրսները, երբ հավելվածի "
+"պատուհանը փակ է։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:186
 msgid "Location Services"
-msgstr ""
+msgstr "Տեղորոշման ծառայություններ"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:187
 msgid "Determine the location of this device."
-msgstr ""
+msgstr "Որոշել այս սարքի գտնվելու վայրը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:200
-#, fuzzy
-#| msgid "Applications"
 msgid "Notifications"
-msgstr "Ծրագրեր"
+msgstr "Ծանուցումներ"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:201
 msgid ""
 "Send notification bubbles that may play sound and appear in Notification "
 "Center."
 msgstr ""
+"Ուղարկել թռուցիկ ծանուցումներ, որոնք կարող են ձայն հնչեցնել և հայտնվել "
+"Ծանուցումների կենտրոնում։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:211
 msgid "Screenshot"
-msgstr ""
+msgstr "Էկրանի նկար"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:212
 msgid "Take pictures of the display without asking first."
-msgstr ""
+msgstr "Նկարել էկրանը՝ առանց նախապես հարցնելու։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:222
 msgid "Wallpaper"
-msgstr ""
+msgstr "Ետնանկար"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:223
 msgid "Set the wallpaper on the desktop and lock screen."
-msgstr ""
+msgstr "Սահմանել աշխատասեղանի և կողպէկրանի ետնանկարը։"
 
 #: src/Permissions/Widgets/AppSettingsView.vala:239
 #, c-format
 msgid "%s permissions"
-msgstr ""
+msgstr "%s-ի թույլտվությունները"
 
 #. / Translators: This is a delimiter that separates types of permissions in the sidebar description
 #: src/Permissions/Widgets/SidebarRow.vala:84
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: src/Startup/Startup.vala:24
 msgid "Launch Apps on Startup"
-msgstr ""
+msgstr "Հավելվածների ինքնագործարկում"
 
 #: src/Startup/Startup.vala:25
 msgid "Add apps to the Startup list by clicking the icon in the toolbar below."
 msgstr ""
+"Ավելացրեք հավելվածներ ինքնագործարկման ցանկում՝ սեղմելով ներքևի գործիքագոտու "
+"պատկերակը։"
 
 #: src/Startup/Startup.vala:45
 msgid "Add Startup App…"
-msgstr ""
+msgstr "Ավելացնել ինքնագործարկվող հավելված…"
 
 #: src/Startup/Backend/KeyFile.vala:99
 msgid "Custom Command"
-msgstr ""
+msgstr "Հատուկ հրաման"
 
 #: src/Startup/Widgets/AppRow.vala:46
 msgid "Remove this app from startup"
-msgstr ""
+msgstr "Հեռացնել այս հավելվածն ինքնագործարկումից"
 
 #: src/Startup/Widgets/AppRow.vala:51
 #, c-format
 msgid "Launch %s on startup"
-msgstr ""
+msgstr "Ինքնագործարկել %s-ը"
 
 #: src/Startup/Widgets/AppChooser.vala:17
 msgid "Search Applications"
-msgstr "Փնտրել ծրագրեր"
+msgstr "Որոնել հավելվածներ"
 
 #: src/Startup/Widgets/AppChooser.vala:37
 msgid "Type in a custom command"
-msgstr ""
+msgstr "Մուտքագրեք հատուկ հրաման"
 
 #: src/Startup/Widgets/AppChooser.vala:50
 msgid "Cancel"
@@ -289,16 +291,15 @@ msgstr "Չեղարկել"
 #. TRANSLATORS: This string is used by screen reader
 #: src/Startup/Widgets/AppChooser.vala:53
 msgid "Select startup app"
-msgstr ""
+msgstr "Ընտրեք ինքնագործարկվող հավելվածը"
 
 #: src/Defaults/DefaultPlug.vala:59
 msgid "Maps"
-msgstr ""
+msgstr "Քարտեզներ"
 
 #: src/Defaults/DefaultPlug.vala:64
-#, fuzzy
 msgid "PDF Viewer"
-msgstr "Պատկերներ ցուցադրող"
+msgstr "PDF դիտարկիչ"
 
 #, fuzzy, c-format
 #~| msgid "Default"
