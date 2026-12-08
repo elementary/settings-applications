@@ -1,3 +1,9 @@
+io.elementary.settings.applications (8.3.1) noble; urgency=medium
+
+  * Release 8.3.1 (#284)
+
+ -- elementary <builds@elementary.io>  Tue, 08 Dec 2026 21:22:01 +0000
+
 io.elementary.settings.applications (8.3.0) noble; urgency=medium
 
   * Release 8.3.0 (#276)
